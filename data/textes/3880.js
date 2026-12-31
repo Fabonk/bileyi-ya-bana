@@ -1,0 +1,1 @@
+BYB.txt(3880,[[1,0,"Mungu wetu utulinde"],[2,0,"Mungu wetu, utulinde na utubariki sote !"],[3,0,"Bwana, uturehemie,"],[4,0,"Tutolee nuru pote !"],[5,0,"Utuangazie uso, tupe na amani yako ! Mungu Baba, Roho, Mwana,"],[6,0,"Tunakushukuru sana !"]]);

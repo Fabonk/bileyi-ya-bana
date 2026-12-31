@@ -1,0 +1,1 @@
+BYB.txt(3992,[[1,0,"Safisheni roho zenu"],[2,0,"Safisheni roho zenu,"],[3,0,"Mle nitafanya makao."],[4,0,"Roho safi (bis) Mle nitafanya makao."],[5,0,"Nymba ya mikono ya watu,"],[6,0,"Sitaingiamo hata kidogo."],[7,0,"Mimi ni Mtakatifu,"],[8,0,"Sitaingiamo rohoni chafu."]]);

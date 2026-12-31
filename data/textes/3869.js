@@ -1,0 +1,1 @@
+BYB.txt(3869,[[1,0,"Mtoto mimi ni maskini"],[2,0,"Mtoto mimi ni maskini,"],[3,0,"Lakini nafurahi kwa kuwa Baba yangu mwema ananitunza vema."],[4,0,"Babangu anipenda sana, anionyesha njia."],[5,0,"Upendo wake unapita uzuri wa dunia."],[6,0,"Katika shida na huzuni naimba kwa furaha :"],[7,0,"« Nina makimbilio yangu kwa Mungu Baba yangu »"]]);

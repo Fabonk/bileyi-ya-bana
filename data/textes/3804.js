@@ -1,0 +1,1 @@
+BYB.txt(3804,[[1,0,"Heri wenye kuitwa"],[2,0,"Heri wenye kuitwa ku karamu"],[3,0,"Ya Mwana Kondoo wa Mungu."],[4,0,"Watamwimbia Yesu (sifa, Aleluya !),"],[5,0,"Watamwimbia Mwana Kondoo wa Mungu."],[6,0,"Watamuabudu Yesu (Alfa na Omega),"],[7,0,"Watamuabudu Mwana Kondoo wa Mungu."],[8,0,"Wataishi na Yesu (milele, milele),"],[9,0,"Wataishi na Mwana Kondoo wa Mungu."]]);

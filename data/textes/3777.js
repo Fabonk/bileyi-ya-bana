@@ -1,0 +1,1 @@
+BYB.txt(3777,[[1,0,"E’ mtoto, yainue macho yako"],[2,0,"E’ mtoto, yainue macho yako mbinguni !"],[3,0,"Bwana Yesu huko juu,"],[4,0,"Kwa upendo akuone."],[5,0,"Ukiomba asikia, akulinda mashakani ;"],[6,0,"Na anakuandalia kao zuri huko kwake."],[7,0,"Penda Yesu, mfuate,"],[8,0,"Tii neno lake pia !"],[9,0,"Tena malaika wake watakuchukua kwake."]]);

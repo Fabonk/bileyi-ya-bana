@@ -1,0 +1,1 @@
+BYB.txt(3715,[[1,0,"Yesu alinipenda"],[2,0,"Yesu alinipenda kwa maisha yangu alinifia kweli nami nitamshukuru"],[3,0,"Bwana ni nguvu yetu sisi ni nyumba yake upokee wokovu usio nunuliwa"],[4,0,"Umwamini Mwokozi njia ya msalaba kwake kuna amani uje usichelewe"],[5,0,"Alinipenda Bwana wangu."],[6,0,"Alinipenda kweli maisha yangu yote ni yeye ananipenda kweli."]]);

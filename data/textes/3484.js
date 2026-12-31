@@ -1,0 +1,1 @@
+BYB.txt(3484,[[1,0,"Macho yangu kumtazama"],[2,0,"Macho yangu kumtazama,"],[3,0,"Masikio yakumsikia,"],[4,0,"Na miguu yakumfuata Yesu, rafiki yangu !"],[5,0,"Roho yangu inapenda Yesu,"],[6,0,"Na ulimi unamshukuru,"],[7,0,"Kwa mikono namtumikia Yesu, rafiki yangu !"]]);
